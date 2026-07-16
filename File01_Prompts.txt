@@ -1,0 +1,20 @@
+PROMPT 1: Thiết lập vai trò và Phân tích hệ thống
+-------------------------------------------------
+Đóng vai một Senior Business Analyst có 10 năm kinh nghiệm trong lĩnh vực FinTech/Ngân hàng số.
+Hãy phân tích yêu cầu nghiệp vụ cho hệ thống mở tài khoản ngân hàng trực tuyến (eKYC) của ABC Bank. 
+Mục tiêu cốt lõi của ngân hàng là "Zero manual operation" – giảm thiểu tối đa sự can thiệp của giao dịch viên.
+Luồng cơ bản: Khách hàng tải app -> Đăng ký thông tin cơ bản -> Chụp ảnh 2 mặt CCCD -> Quét khuôn mặt (Liveness check) -> Hệ thống đối chiếu dữ liệu -> Cấp số tài khoản tự động nếu hợp lệ.
+
+Vui lòng phân tích và trả về các thành phần sau:
+1. Actors (Các tác nhân tham gia hệ thống).
+2. Business Flow (Luồng nghiệp vụ từng bước chi tiết).
+3. Functional Requirements (Yêu cầu chức năng).
+4. Non-Functional Requirements (Yêu cầu phi chức năng: bảo mật, hiệu năng...).
+5. Assumptions & Business Rules (Giả định và Quy tắc nghiệp vụ của ngân hàng).
+
+
+PROMPT 2: Chuyển đổi Artifacts
+-------------------------------------------------
+Dựa trên kết quả phân tích hệ thống ở trên, hãy tiếp tục sinh ra các tài liệu sau:
+1. Danh sách User Story (Viết theo chuẩn: As a... I want to... So that...).
+2. Danh sách Use Case.
